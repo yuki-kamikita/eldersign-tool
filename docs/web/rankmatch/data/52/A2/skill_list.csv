@@ -1,0 +1,71 @@
+player,letter,出場回数,monster,level,variant,image,A(アクティブ),P(コンパニオン),match01,match02,match03,match04,match05,match06,match07,match08,match09,match10,match11
+koganei,D,7,シャンタク鳥,70,原,https://eldersign.jp/img/mi/g/f0/037_shantak_0g4.png,のしかかり / インクリーズ / スウィング / チャージ / 光のベール,戦いのエール / 防御ブースト,A-D,B-D,D-E,D-F,D-G,D-I,D-L,,,,
+koganei,D,4,ワイバーン,70,亜1,https://eldersign.jp/img/mi/g/f0/029_wyvern_1g7.png,スパイクテイル / ダブルアタック / チャージ / ベノムスティング / 光の刻印,戦いのエール / 防御ブースト,A-D,D-G,D-I,D-L,,,,,,,
+koganei,D,10,アークディスプレイサー,70,原,https://eldersign.jp/img/mi/g/f0/057_arch-displacers_0g4.png,エーテルクラウド / カラカス / ガイドスター / ヒーリング / ホロウワールド,エンジェリックウィング / リジェネレイト / 心の壁 / 心の棘 / 魔力ブースト,A-D,B-D,C-D,D-F,D-G,D-H,D-I,D-J,D-K,D-L,
+koganei,D,3,ナイトゴーント,50,原,https://eldersign.jp/img/mi/s/f0/035_night-gaunt_0g4.png,アムネジア / ウィンドボルト / カラカス / キャンセレイション / ヒーリング,クィックオーダー,A-D,D-G,D-I,,,,,,,,
+koganei,D,2,ドール,70,原,https://eldersign.jp/img/mi/g/f0/056_dhole_0g1.png,のしかかり / アースクェイク / ダルバドーハ / チャージ / 光の刻印,リジェネレイト / 戦いのエール / 防御ブースト,B-D,D-H,,,,,,,,,
+koganei,D,1,アルルーナ,62,原,https://eldersign.jp/img/mi/g/f0/040_alrunes_0g4.png,アイスランス / トランキリティ,守りのミンネ / 防御ブースト,B-D,,,,,,,,,,
+koganei,D,1,ティンダロスハウンド,57,原,https://eldersign.jp/img/mi/g/f0/054_hounds-of-tindalos_0g4.png,スキュアー / ハードブロウ / ルルハラント,クィックオーダー,C-D,,,,,,,,,,
+koganei,D,3,ダークヤング,70,原,https://eldersign.jp/img/mi/g/f0/055_dark-young_0g1.png,ガッシマ / スキュアー / スタンピード / チャージ / 光の刻印,ハートオブマーブル / 戦いのエール / 防御ブースト,C-D,D-H,D-J,,,,,,,,
+koganei,D,4,オールドワン,62,原,https://eldersign.jp/img/mi/g/f0/051_old-one_0g4.png,セメタリーゲート / ダークボルト / ヒーリング / ミラーズ / ユロール,心の棘 / 魔力ブースト,C-D,D-E,D-F,D-H,,,,,,,
+koganei,D,2,エアリエル,61,原,https://eldersign.jp/img/mi/g/f0/039_ariel_0g4.png,アイスランス / セメタリーゲート / テンペスト / フェアリーエイド / フサリア,守りのミンネ / 心の棘 / 防御ブースト / 魔力ブースト,D-E,D-K,,,,,,,,,
+koganei,D,1,サキュバス,60,原,https://eldersign.jp/img/mi/g/f0/043_succubus_0g1.png,セメタリーゲート / ダークボルト / ヒーリング,心の棘,D-E,,,,,,,,,,
+koganei,D,1,ハンティングホラー,51,原,https://eldersign.jp/img/mi/g/f1/100_hunting-horror_0g4.png,ウラザイス / セメタリーゲート / テンペスト / 悪魔のトリル,心の棘 / 魔力ブースト,D-F,,,,,,,,,,
+koganei,D,1,ハイドラ,62,原,https://eldersign.jp/img/mi/g/f0/048_hydra_0g4.png,ガッシマ / スタンピード / チャージ / 光の刻印,戦いのエール / 防御ブースト,D-J,,,,,,,,,,
+koganei,D,2,ワンプ,50,原,https://eldersign.jp/img/mi/s/f0/033_wamp_0g1.png,ウィンドボルト / カラカス / クリアランス / セメタリーゲート / ヒーリング,エンジェリックウィング / セントリー / 心の棘 / 魔力ブースト,D-J,D-L,,,,,,,,,
+koganei,D,1,ハティ,70,原,https://eldersign.jp/img/mi/g/f0/090_hati_0g4.png,アースクェイク / スキュアー / ステイシス / ランドスライド / 光のベール,戦いのエール / 防御ブースト,D-K,,,,,,,,,,
+koganei,D,1,セイレン弐式,50,原,https://eldersign.jp/img/mi/s/f0/024_seiren_0g4.png,アウェイクニング / フサリア,心の棘 / 魔力ブースト,D-K,,,,,,,,,,
+イマクロ,F,11,ヴァルキュリア (1),90,亜1,https://eldersign.jp/img/mi/p/f0/099_valkyyrja_1g7.png,フェアリーキラー / ブラッドセイバー / ホロウワールド / ヴァルキリージャベリン / ヴェンデッタ,守りのミンネ / 戦いのエール,A-F,B-F,C-F,D-F,E-F,F-G,F-H,F-I,F-J,F-K,F-L
+イマクロ,F,11,ヴァルキュリア (2),90,亜2,https://eldersign.jp/img/mi/p/f0/099_valkyyrja_2g4.png,テケリ・リ / フィースト / フェアリーキラー / ホロウワールド,守りのミンネ / 戦いのエール,A-F,B-F,C-F,D-F,E-F,F-G,F-H,F-I,F-J,F-K,F-L
+イマクロ,F,11,バンシー (1),70,亜1,https://eldersign.jp/img/mi/g/f0/097_banshee_1g7.png,ブラッドムーン / プロテクトディザスター / ミラージュレイン / ルナエクリプス / 合葬,クィックオーダー / 悪目立ち,A-F,B-F,C-F,D-F,E-F,F-G,F-H,F-I,F-J,F-K,F-L
+イマクロ,F,11,バンシー (2),70,亜2,https://eldersign.jp/img/mi/g/f0/097_banshee_2g7.png,アンブッシュ / エーテルクラウド / サルーア / ブラッドスティール / プレイグ,クィックオーダー / 命中ブースト,A-F,B-F,C-F,D-F,E-F,F-G,F-H,F-I,F-J,F-K,F-L
+けけけけ,B,11,ゴブリンキング,90,亜1,https://eldersign.jp/img/mi/p/f0/084_goblin-king_1g7.png,ストーン / ストーンレイン / ルビーレイン,戦いのエール / 攻撃ブースト,A-B,B-C,B-D,B-E,B-F,B-G,B-H,B-I,B-J,B-K,B-L
+けけけけ,B,11,ペリ,90,亜2,https://eldersign.jp/img/mi/p/f0/042_peri_2g7.png,アウェイクニング / ストーンレイン / セメタリーゲート / ヒヤデスウィンド / レーヴァテイン,クィックオーダー,A-B,B-C,B-D,B-E,B-F,B-G,B-H,B-I,B-J,B-K,B-L
+けけけけ,B,11,フラーユ,90,原,https://eldersign.jp/img/mi/p/f0/058_floweyu_0g4.png,アイスランス / ストーンレイン / フェアリーエイド / ペイルムーン / 桜花泡影,クィックオーダー,A-B,B-C,B-D,B-E,B-F,B-G,B-H,B-I,B-J,B-K,B-L
+けけけけ,B,11,サキュバス,90,亜2,https://eldersign.jp/img/mi/p/f0/043_succubus_2g7.png,スタンダールシンドローム / ヒヤデスウィンド,クィックオーダー,A-B,B-C,B-D,B-E,B-F,B-G,B-H,B-I,B-J,B-K,B-L
+ルーシー,E,11,ガルガンチュア,90,亜1,https://eldersign.jp/img/mi/p/f0/055_dark-young_1g4.png,くすぐり / ガッシマ / スタンピード / ベノムスティング / 熱傷,リジェネレイト / 防御ブースト,A-E,B-E,C-E,D-E,E-F,E-G,E-H,E-I,E-J,E-K,E-L
+ルーシー,E,11,ヴォラクス,70,原,https://eldersign.jp/img/mi/g/f0/056_dhole_0g4.png,インクリーズ / カロウシブスピット / ガッシマ / スキュアー / ブラッドセイバー,守りのミンネ / 攻撃ブースト,A-E,B-E,C-E,D-E,E-F,E-G,E-H,E-I,E-J,E-K,E-L
+ルーシー,E,11,イブリス,69,原,https://eldersign.jp/img/mi/g/f0/043_succubus_0g4.png,アンブッシュ / エルザガ / エルフショット / セメタリーゲート / 光のベール,レジストバインド / 心の棘,A-E,B-E,C-E,D-E,E-F,E-G,E-H,E-I,E-J,E-K,E-L
+ルーシー,E,11,アンティキティ,70,原,https://eldersign.jp/img/mi/g/f0/051_old-one_0g4.png,エルフショット / セメタリーゲート / ヒーリングスパイク / ミラーズ / ユロール,リジェネレイト / 命中ブースト,A-E,B-E,C-E,D-E,E-F,E-G,E-H,E-I,E-J,E-K,E-L
+緋月,L,11,ドーノレ,70,原,https://eldersign.jp/img/mi/g/f0/056_dhole_0g4.png,アースクェイク / カロウシブスピット / ダブルアタック / チャージ,ハートオブオーシャン / リジェネレイト,A-L,B-L,C-L,D-L,E-L,F-L,G-L,H-L,I-L,J-L,K-L
+緋月,L,11,ψドール,70,原,https://eldersign.jp/img/mi/g/f0/056_dhole_0g7.png,アースクェイク / カロウシブスピット / ガッシマ / スキュアー / 光の刻印,リジェネレイト,A-L,B-L,C-L,D-L,E-L,F-L,G-L,H-L,I-L,J-L,K-L
+緋月,L,11,ψF.S.M.,70,原,https://eldersign.jp/img/mi/g/f0/053_fsm_0g7.png,セメタリーゲート / ダークウェーブ / ダークネビュラ / ハスタリーザ / フサリア,リジェネレイト / 魔力ブースト,A-L,B-L,C-L,D-L,E-L,F-L,G-L,H-L,I-L,J-L,K-L
+緋月,L,11,ψスターヴァンパイア,84,亜1,https://eldersign.jp/img/mi/p/f0/052_star-vampire_1g4.png,アンガドーリエラ / ダークボルト / ミラーズ / ユロール / 光のベール,リジェネレイト,A-L,B-L,C-L,D-L,E-L,F-L,G-L,H-L,I-L,J-L,K-L
+穀潰し,H,11,I.B.U. (1),49,亜1,https://eldersign.jp/img/mi/g/f1/111_ipu_1g4.png,インクリーズ / ステイシス / ダルネス / ダーケストアワー / ヒーリングスパイク,HPブースト / クィックオーダー,A-H,B-H,C-H,D-H,E-H,F-H,G-H,H-I,H-J,H-K,H-L
+穀潰し,H,11,I.B.U. (2),49,亜1,https://eldersign.jp/img/mi/g/f1/111_ipu_1g4.png,インクリーズ / ジャミング / スリートストーム / ダーケストアワー / ヒーリングスパイク,クィックオーダー / 命中ブースト,A-H,B-H,C-H,D-H,E-H,F-H,G-H,H-I,H-J,H-K,H-L
+穀潰し,H,11,I.B.U. (3),49,亜1,https://eldersign.jp/img/mi/g/f1/111_ipu_1g4.png,ダーケストアワー / ニグラーヌ / ヒーリングスパイク / ポイズンクラウド,クィックオーダー / 地味づくり,A-H,B-H,C-H,D-H,E-H,F-H,G-H,H-I,H-J,H-K,H-L
+穀潰し,H,11,I.B.U. (4),50,亜1,https://eldersign.jp/img/mi/g/f1/111_ipu_1g4.png,ダルネス / ダーケストアワー / ヒヤデスウィンド / ヒーリングスパイク / リドル,クィックオーダー / 地味づくり,A-H,B-H,C-H,D-H,E-H,F-H,G-H,H-I,H-J,H-K,H-L
+変なヤギ,K,9,アルルーナ,32,亜2,https://eldersign.jp/img/mi/p/f0/040_alrunes_2g4.png,エンジェルダスト / セメタリーゲート / テンペスト / ヒーリングスパイク / フサリア,ハートオブウィンド / ミラージュ / 守りのミンネ / 戦いのエール / 魔力ブースト,A-K,C-K,D-K,F-K,G-K,H-K,I-K,J-K,K-L,,
+変なヤギ,K,9,バステト,48,原,https://eldersign.jp/img/mi/g/f1/110_bastet_0g4.png,ガッシマ / ダークネビュラ / ヒーリングスパイク / フロストコラムス / ランパート,ミラージュ / 守りのミンネ / 戦いのエール / 魔力ブースト,A-K,C-K,D-K,F-K,G-K,H-K,I-K,J-K,K-L,,
+変なヤギ,K,2,カシャ,41,亜1,https://eldersign.jp/img/mi/s/f0/013_kasha_1g7.png,テンプテイション / ヒーリング / フサリア / 火葬 / 狐火,バナナフロート / フレイムシギル,A-K,C-K,,,,,,,,,
+変なヤギ,K,2,ネジリ,41,亜2,https://eldersign.jp/img/mi/s/f0/005_gwyllion_2g4.png,エルフショット / テンプテイション / ヒーリング / ルビーライト,バナナフロート / 遮光布,A-K,C-K,,,,,,,,,
+変なヤギ,K,1,ショゴス,50,原,https://eldersign.jp/img/mi/s/f0/034_shoggoth_0g7.png,インクリーズ / イートアライブ / チャージ / ペトロガス / 光のベール,守りのミンネ / 戦いのエール,B-K,,,,,,,,,,
+変なヤギ,K,8,トレント,41,亜2,https://eldersign.jp/img/mi/g/f0/089_treant_2g7.png,キャンセレイション / スリートストーム / セメタリーゲート / フィッシャー / フォトケミカルスモッグ,コールドアシスト / コールドシギル / ドルフィンフロート / 守りのミンネ / 戦いのエール / 敏捷ブースト / 魔力ブースト,B-K,D-K,F-K,G-K,H-K,I-K,J-K,K-L,,,
+変なヤギ,K,1,ウシロ,48,亜1,https://eldersign.jp/img/mi/g/f0/035_night-gaunt_1g7.png,ストーン / セメタリーゲート / フォトケミカルスモッグ,ハートオブウィンド,B-K,,,,,,,,,,
+変なヤギ,K,1,クルミ,50,原,https://eldersign.jp/img/mi/g/f0/057_arch-displacers_0g4.png,スリープクラウド / ホロウワールド / 光のベール,バナナフロート / 遮光布,B-K,,,,,,,,,,
+変なヤギ,K,6,サキ,50,亜2,https://eldersign.jp/img/mi/s/f0/005_gwyllion_2g7.png,ウィンドボルト / ヒーリング / ペイルムーン / ホワイトインペール / 光の楔,コールドシギル / ドルフィンフロート / ハートオブウィンド / バインドブレイス,D-K,F-K,H-K,I-K,J-K,K-L,,,,,
+変なヤギ,K,1,トジマリ,60,亜1,https://eldersign.jp/img/mi/g/f0/029_wyvern_1g4.png,アースクェイク / エイミング / クリティカルスパイク / バインドグラスプ / ベノムスティング,戦いのエール / 防御ブースト,E-K,,,,,,,,,,
+変なヤギ,K,1,ルスバン,33,亜1,https://eldersign.jp/img/mi/g/f0/029_wyvern_1g7.png,エイミング / クリティカルスパイク / スパイクテイル / チャージ / ベノムスティング,戦いのエール / 防御ブースト,E-K,,,,,,,,,,
+変なヤギ,K,1,姑獲鳥,43,亜2,https://eldersign.jp/img/mi/g/f0/098_ubume_2g4.png,アフェクション / テンプテイション / リヴァイヴ / 狐火 / 風葬,ミラージュ / 魔力ブースト,E-K,,,,,,,,,,
+変なヤギ,K,1,ペリュトン,56,原,https://eldersign.jp/img/mi/g/f0/047_peryton_0g4.png,アウェイクニング / バーニングレイジ / フサリア / ルビーライト / 狐火,フレイムアシスト / 魔力ブースト,E-K,,,,,,,,,,
+変なヤギ,K,1,アト,50,亜2,https://eldersign.jp/img/mi/s/f0/005_gwyllion_2g4.png,ウィンドボルト / エーテルクラウド / 光のベール / 光の楔,戦いのエール / 防御ブースト,G-K,,,,,,,,,,
+ルイン,A,11,パズズ (1),66,原,https://eldersign.jp/img/mi/g/f0/045_pazuzu_0g4.png,くすぐり / デルタスラッシュ / パリィ / ファストブレード / 超低周波,リフレクション / 攻撃ブースト,A-B,A-C,A-D,A-E,A-F,A-G,A-H,A-I,A-J,A-K,A-L
+ルイン,A,11,パズズ (2),63,亜1,https://eldersign.jp/img/mi/p/f0/045_pazuzu_1g4.png,デルタスラッシュ / パリィ / ベノムスティング / ランドスライド,リフレクション / 敏捷ブースト,A-B,A-C,A-D,A-E,A-F,A-G,A-H,A-I,A-J,A-K,A-L
+ルイン,A,11,お雛,66,亜2,https://eldersign.jp/img/mi/g/f0/098_ubume_2g7.png,アフェクション / イーヴルフルート / 燐火,ハートオブオーシャン,A-B,A-C,A-D,A-E,A-F,A-G,A-H,A-I,A-J,A-K,A-L
+ルイン,A,11,シィラ,70,原,https://eldersign.jp/img/mi/g/f0/041_rusalka_0g7.png,アイスランス / コールドボルト / スノウストーム / フラッド / 悪魔のトリル,リジェネレイト,A-B,A-C,A-D,A-E,A-F,A-G,A-H,A-I,A-J,A-K,A-L
+おさー,I,11,ペリュトン,68,亜2,https://eldersign.jp/img/mi/p/f0/047_peryton_2g1.png,イーヴルフルート / ステイシス / フライト / 月光浴 / 滅びの翼,心の棘,A-I,B-I,C-I,D-I,E-I,F-I,G-I,H-I,I-J,I-K,I-L
+おさー,I,11,ワイバーン,70,亜1,https://eldersign.jp/img/mi/g/f0/029_wyvern_1g7.png,エイミング / チャージ / ハードブロウ / ベノムスティング / 光の刻印,命中ブースト / 戦いのエール,A-I,B-I,C-I,D-I,E-I,F-I,G-I,H-I,I-J,I-K,I-L
+おさー,I,11,シルバードラゴン,70,原,https://eldersign.jp/img/mi/g/f0/050_silver-dragon_0g4.png,フサリア / フラッシュファイア / リヴァイヴ / 炎の刻印 / 狐火,フレイムアシスト,A-I,B-I,C-I,D-I,E-I,F-I,G-I,H-I,I-J,I-K,I-L
+おさー,I,11,ナイトもそう思います,70,原,https://eldersign.jp/img/mi/g/f0/035_night-gaunt_0g7.png,インクリーズ / イーヴルフルート / エルフショット / キャンセレイション / ヒーリング,クィックオーダー,A-I,B-I,C-I,D-I,E-I,F-I,G-I,H-I,I-J,I-K,I-L
+Re.T.K.G.,J,11,ハイドラ,53,亜2,https://eldersign.jp/img/mi/p/f0/048_hydra_2g4.png,のしかかり / アムネジア / スタンピード / ベノムスパイン / ラーヴァフロウ,アクアノート / セントリー,A-J,B-J,C-J,D-J,E-J,F-J,G-J,H-J,I-J,J-K,J-L
+Re.T.K.G.,J,11,ヴァルキュリア,66,亜1,https://eldersign.jp/img/mi/p/f0/099_valkyyrja_1g4.png,ウォークライ / クリティカルスパイク / パリィ / プライマルシー / ヴァルキリージャベリン,バインドブレイス / 遮光布,A-J,B-J,C-J,D-J,E-J,F-J,G-J,H-J,I-J,J-K,J-L
+Re.T.K.G.,J,11,ハンティングホラー,51,亜1,https://eldersign.jp/img/mi/p/f1/100_hunting-horror_1g4.png,ウラザイス / ガティス / ステイシス / ヒヤデスウィンド / ヒーリング,アクアノート / コールドシギル,A-J,B-J,C-J,D-J,E-J,F-J,G-J,H-J,I-J,J-K,J-L
+Re.T.K.G.,J,11,エアリエル,52,亜2,https://eldersign.jp/img/mi/p/f0/039_ariel_2g4.png,アイギスシールド / アイスランス / クレンズ / ストームワーニング / テンペスト,ハートオブウィンド,A-J,B-J,C-J,D-J,E-J,F-J,G-J,H-J,I-J,J-K,J-L
+きさらん,C,11,グリフィン,70,亜1,https://eldersign.jp/img/mi/g/f0/018_griffin_1g4.png,ソニックブーム / チャージ / ハードブロウ / ホースベイン,ミラージュ / 命中ブースト,A-C,B-C,C-D,C-E,C-F,C-G,C-H,C-I,C-J,C-K,C-L
+きさらん,C,11,ヴァルキュリア,70,原,https://eldersign.jp/img/mi/g/f0/099_valkyyrja_0g7.png,エインヘリヤル / ダブルアタック / チャージ / フサリア / ヴァルキリージャベリン,攻撃ブースト,A-C,B-C,C-D,C-E,C-F,C-G,C-H,C-I,C-J,C-K,C-L
+きさらん,C,11,ティターニア,70,原,https://eldersign.jp/img/mi/g/f1/106_titania_0g7.png,アウェイクニング / グリムシャドウ / フェイト / ペイルムーン / ホワイトインペール,魔力ブースト,A-C,B-C,C-D,C-E,C-F,C-G,C-H,C-I,C-J,C-K,C-L
+きさらん,C,11,バンシー,70,亜2,https://eldersign.jp/img/mi/g/f0/097_banshee_2g4.png,フェイト / フサリア / フューネラルマーチ / ヴィジョン / 水流,魔力ブースト,A-C,B-C,C-D,C-E,C-F,C-G,C-H,C-I,C-J,C-K,C-L
+シマシマ,G,11,ドラケイ,54,原,https://eldersign.jp/img/mi/g/f0/092_dracae_0g7.png,バブルマトリクス / 早瀬,カウンター / ハートオブフレイム,A-G,B-G,C-G,D-G,E-G,F-G,G-H,G-I,G-J,G-K,G-L
+シマシマ,G,11,ヴァルキュリア,25,原,https://eldersign.jp/img/mi/g/f0/099_valkyyrja_0g4.png,ヴァルキリージャベリン,カウンター / ハートオブフレイム,A-G,B-G,C-G,D-G,E-G,F-G,G-H,G-I,G-J,G-K,G-L
+シマシマ,G,11,ユロール,82,亜2,https://eldersign.jp/img/mi/p/f1/100_hunting-horror_2g4.png,ステイシス / ストーン / 光のベール,HPブースト / クィックオーダー,A-G,B-G,C-G,D-G,E-G,F-G,G-H,G-I,G-J,G-K,G-L
+シマシマ,G,11,オールドワン,40,亜1,https://eldersign.jp/img/mi/p/f0/051_old-one_1g1.png,ミラーズ,セントリー / ハートオブフレイム,A-G,B-G,C-G,D-G,E-G,F-G,G-H,G-I,G-J,G-K,G-L
